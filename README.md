@@ -1,0 +1,2 @@
+# vaidgurujiayurveda
+ayurveda medicine
